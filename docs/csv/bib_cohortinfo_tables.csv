@@ -8,6 +8,6 @@ BiB_CohortInfo.mother_info,BiB_CohortInfo,mother_info,Person information Mother,
 BiB_CohortInfo.id_linkage,BiB_CohortInfo,id_linkage,ID Linkage,bib,participant,,,4,13959,13776,2024-05-14 09:12:25
 BiB_CohortInfo.preg_info,BiB_CohortInfo,preg_info,Pregnancy information,bib,participant,,,10,13776,12453,2024-05-14 09:12:26
 BiB_CohortInfo.genotyping_info,BiB_CohortInfo,genotyping_info,BiB genotyping data linkage,bib,participant,,,10,21256,20710,2024-05-14 09:12:25
-BiB_CohortInfo.exomeseq_info,BiB_CohortInfo,exomeseq_info,BiB exome sequencing data linkage,bib,participant,,,7,3265,3092,2024-05-14 09:12:25
+BiB_CohortInfo.exomeseq_info,BiB_CohortInfo,exomeseq_info,BiB exome sequencing data linkage,bib,participant,,,10,22414,22238,2026-09-30 13:25:15.172531
 BiB_CohortInfo.dnam_info,BiB_CohortInfo,dnam_info,BiB DNA methylation data linkage,bib,participant,,,6,1885,1883,2024-05-14 09:12:24
 BiB_CohortInfo.dnam_controls,BiB_CohortInfo,dnam_controls,BiB DNA methylation control sample IDs,bib,lab_id,,,1,25,1,2024-05-14 09:12:24
