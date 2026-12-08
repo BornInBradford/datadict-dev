@@ -6,9 +6,9 @@ BiB_CohortInfo.dnam_controls,BiB_CohortInfo,dnam_controls,BiB DNA methylation co
 BiB_CohortInfo.child_info,BiB_CohortInfo,child_info,BiB Child Information,bib,BiBChildID,,,12,13858,13675,2026-12-08 07:41:12.730204
 BiB_CohortInfo.participants,BiB_CohortInfo,participants,BiB Participant Information,bib,BiBPersonID,,,7,29664,29664,2026-12-08 07:41:14.020048
 BiB_CohortInfo.pregnancies,BiB_CohortInfo,pregnancies,BiB Pregnancy Information,bib,BiBMotherID,,,14,13776,13776,2026-12-08 07:41:14.917065
-BiB_CohortInfo.ethnicity_child,BiB_CohortInfo,ethnicity_child,BiB Child Ethnicity Information,bib,BiBPersonID,,,7,13858,13858,2026-12-08 08:45:35.254305
-BiB_CohortInfo.ethnicity_father,BiB_CohortInfo,ethnicity_father,BiB Father Ethnicity Information,bib,BiBPersonID,,,12,3353,3353,2026-12-08 08:46:09.501774
-BiB_CohortInfo.ethnicity_mother,BiB_CohortInfo,ethnicity_mother,BiB Mother Ethnicity Information,bib,BiBPersonID,,,12,12453,12453,2026-12-08 08:46:42.029934
+BiB_CohortInfo.ethnicity_child,BiB_CohortInfo,ethnicity_child,BiB Child Ethnicity Information,bib,BiBPersonID,,,7,13858,13858,2026-12-08 10:52:04.096714
+BiB_CohortInfo.ethnicity_father,BiB_CohortInfo,ethnicity_father,BiB Father Ethnicity Information,bib,BiBPersonID,,,12,3353,3353,2026-12-08 10:50:55.047249
+BiB_CohortInfo.ethnicity_mother,BiB_CohortInfo,ethnicity_mother,BiB Mother Ethnicity Information,bib,BiBPersonID,,,12,12453,12453,2026-12-08 10:50:26.721178
 BiB_Baseline.base_m_survey,BiB_Baseline,base_m_survey,Mother baseline survey,bib,participant,,,342,11395,10519,2024-05-14 09:12:00
 BiB_Baseline.base_m2_foodfrequency,BiB_Baseline,base_m2_foodfrequency,Mother food frequency and knowledge survey questions phase 2,bib,participant,,,43,4494,4494,2024-05-14 09:12:04
 BiB_Baseline.base_m1_consumptionoffats,BiB_Baseline,base_m1_consumptionoffats,Mother consumption of fats survey questions phase 1,bib,participant,,,21,104,104,2024-05-14 09:12:03
@@ -278,12 +278,11 @@ BiB_LifeCycle.urban_ath_yearly_rep,BiB_LifeCycle,urban_ath_yearly_rep,Urban Expo
 BiB_LifeCycle.chemicals_ath_non_rep,BiB_LifeCycle,chemicals_ath_non_rep,Chemical Exposures Non-Repeated Variables - ATHLETE,bib,participant,,,1,13858,13858,2026-02-24 15:10:30.697817
 BiB_LifeCycle.chemicals_ath_trimester_rep,BiB_LifeCycle,chemicals_ath_trimester_rep,Chemical Exposures Trimester-Repeated Variables - ATHLETE,bib,participant,,,107,14072,13858,2026-02-24 15:13:53.693686
 BiB_LifeCycle.chemicals_ath_yearly_rep,BiB_LifeCycle,chemicals_ath_yearly_rep,Chemical Exposures Yearly-Repeated Variables - ATHLETE,bib,participant,,,107,14063,13858,2026-02-24 15:14:41.972868
-BiBBS_CohortInfo.recruitment,BiBBS_CohortInfo,recruitment,Pregnancy recruitment,bibbs,hospital patient,,,21,24918,20887,2024-05-14 09:15:46
-BiBBS_CohortInfo.pregnancy,BiBBS_CohortInfo,pregnancy,Recruited pregnancy information,bibbs,participant,,,15,2626,2425,2024-05-14 09:15:46
-BiBBS_CohortInfo.mother,BiBBS_CohortInfo,mother,Recruited mother information,bibbs,participant,,,10,2425,2425,2024-05-14 09:15:46
-BiBBS_CohortInfo.child,BiBBS_CohortInfo,child,Child information,bibbs,participant,,,13,2510,2510,2024-05-14 09:15:46
-BiBBS_CohortInfo.partner,BiBBS_CohortInfo,partner,Partner information,bibbs,participant,,,9,264,264,2024-05-14 09:15:46
-BiBBS_Baseline.pregnancy_survey,BiBBS_Baseline,pregnancy_survey,Mother baseline pregnancy survey,bibbs,participant,,,328,2564,2378,2024-05-14 09:15:45
+BiBBS_CohortInfo.child,BiBBS_CohortInfo,child,BiBBS Child Information,bibbs,participant,,,12,5295,5236,2026-12-08 11:08:09.568939
+BiBBS_CohortInfo.crm_participants,BiBBS_CohortInfo,crm_participants,CRM participant information,bibbs,participant,,,55,5727,5668,2026-12-08 11:08:10.131498
+BiBBS_CohortInfo.participants,BiBBS_CohortInfo,participants,Participant information,bibbs,participant,,,6,10224,10224,2026-12-08 11:08:09.709591
+BiBBS_CohortInfo.pregnancies,BiBBS_CohortInfo,pregnancies,Recruited pregnancies information,bibbs,participant,,,13,5727,5668,2026-12-08 11:08:09.818979
+BiBBS_Baseline.baseline_survey,BiBBS_Baseline,baseline_survey,Mother baseline pregnancy survey,bibbs,participant,,,306,4169,4169,2026-12-08 12:20:20.670218
 BiBBS_Geographic.bibbs_geog_person,BiBBS_Geographic,bibbs_geog_person,BiBBS person level geographic information,bibbs,participant,,,15,83426,9432,2024-05-14 09:15:48
 BiBBS_Geographic.bibbs_geog_property,BiBBS_Geographic,bibbs_geog_property,BiBBS property level geographic information,bibbs,property,,,12,6611,6611,2024-05-14 09:15:49
 BiBBS_Geographic.bibbs_geog_lsoa,BiBBS_Geographic,bibbs_geog_lsoa,BiBBS LSOA level geographic information,bibbs,lsoa,,,10,719,719,2024-05-14 09:15:47
