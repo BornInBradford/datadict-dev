@@ -8,4 +8,4 @@ BiB_CohortInfo.participants,BiB_CohortInfo,participants,BiB Participant Informat
 BiB_CohortInfo.pregnancies,BiB_CohortInfo,pregnancies,BiB Pregnancy Information,bib,BiBMotherID,,,14,13776,13776,2026-12-08 07:41:14.917065
 BiB_CohortInfo.ethnicity_child,BiB_CohortInfo,ethnicity_child,BiB Child Ethnicity Information,bib,BiBPersonID,,,7,13858,13858,2026-12-08 10:52:04.096714
 BiB_CohortInfo.ethnicity_father,BiB_CohortInfo,ethnicity_father,BiB Father Ethnicity Information,bib,BiBPersonID,,,12,3353,3353,2026-12-08 10:50:55.047249
-BiB_CohortInfo.ethnicity_mother,BiB_CohortInfo,ethnicity_mother,BiB Mother Ethnicity Information,bib,BiBPersonID,,,12,12453,12453,2026-12-08 10:50:26.721178
+BiB_CohortInfo.ethnicity_mother,BiB_CohortInfo,ethnicity_mother,BiB Mother Ethnicity Information,bib,BiBPersonID,,,12,12453,12453,2026-12-08 12:13:41.80611
